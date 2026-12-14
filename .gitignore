@@ -1,0 +1,10 @@
+# Only reviewed source files and documentation belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/prepare_data.py
+!/train.py
+!/data/
+/data/*
+!/data/README.md
